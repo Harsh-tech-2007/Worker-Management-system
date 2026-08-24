@@ -7,28 +7,4 @@
     "age": 25,
     "city": "Chicago"
   },
-  {
-    "id": "3535ddac-eeb7-4590-be86-181dfa46b684",
-    "name": "harsh op",
-    "email": "harshop885@gmail.com",
-    "phone": "9599579507",
-    "age": 3,
-    "city": "Delhi"
-  },
-  {
-    "id": "af664f7b-b36a-4018-9130-a309a23aca3a",
-    "name": "ok",
-    "email": "harshop885@gmail.com",
-    "phone": "9599579507",
-    "age": 55,
-    "city": "Delhi"
-  },
-  {
-    "id": "12796361-8fd2-4035-90dc-9e01ebadcf70",
-    "name": "harsh Agrahari",
-    "email": "harshop885@gmail.com",
-    "phone": "9599579507",
-    "age": 90,
-    "city": "Delhi"
-  }
 ]
